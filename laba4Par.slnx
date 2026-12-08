@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="laba4Par/laba4Par.vcxproj" Id="84e56be3-ef7f-4d60-9318-1198a4a90739" />
+</Solution>
